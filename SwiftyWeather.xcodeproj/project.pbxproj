@@ -8,17 +8,26 @@
 
 /* Begin PBXBuildFile section */
 		A734E7F52FB6D136002FEA12 /* SwiftyWeatherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A734E7F42FB6D136002FEA12 /* SwiftyWeatherApp.swift */; };
-		A734E7F72FB6D136002FEA12 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A734E7F62FB6D136002FEA12 /* ContentView.swift */; };
+		A734E7F72FB6D136002FEA12 /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A734E7F62FB6D136002FEA12 /* WeatherView.swift */; };
 		A734E7F92FB6D139002FEA12 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A734E7F82FB6D139002FEA12 /* Assets.xcassets */; };
 		A734E7FC2FB6D139002FEA12 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A734E7FB2FB6D139002FEA12 /* Preview Assets.xcassets */; };
+		A734E8052FB81DCD002FEA12 /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A734E8042FB81DCD002FEA12 /* WeatherViewModel.swift */; };
+		A75362402FBEADCF00D36CE9 /* UnitSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A753623F2FBEADCF00D36CE9 /* UnitSystem.swift */; };
+		A75362422FBEAEEF00D36CE9 /* PreferenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75362412FBEAEEF00D36CE9 /* PreferenceView.swift */; };
+		A75362442FC00BED00D36CE9 /* Preference.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75362432FC00BED00D36CE9 /* Preference.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		A734E7F12FB6D136002FEA12 /* SwiftyWeather.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftyWeather.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A734E7F42FB6D136002FEA12 /* SwiftyWeatherApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftyWeatherApp.swift; sourceTree = "<group>"; };
-		A734E7F62FB6D136002FEA12 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A734E7F62FB6D136002FEA12 /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
 		A734E7F82FB6D139002FEA12 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A734E7FB2FB6D139002FEA12 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A734E8022FB6D298002FEA12 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A734E8042FB81DCD002FEA12 /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModel.swift; sourceTree = "<group>"; };
+		A753623F2FBEADCF00D36CE9 /* UnitSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnitSystem.swift; sourceTree = "<group>"; };
+		A75362412FBEAEEF00D36CE9 /* PreferenceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceView.swift; sourceTree = "<group>"; };
+		A75362432FC00BED00D36CE9 /* Preference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preference.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,8 +61,13 @@
 			isa = PBXGroup;
 			children = (
 				A734E7F42FB6D136002FEA12 /* SwiftyWeatherApp.swift */,
-				A734E7F62FB6D136002FEA12 /* ContentView.swift */,
+				A753623F2FBEADCF00D36CE9 /* UnitSystem.swift */,
+				A734E7F62FB6D136002FEA12 /* WeatherView.swift */,
+				A75362412FBEAEEF00D36CE9 /* PreferenceView.swift */,
+				A75362432FC00BED00D36CE9 /* Preference.swift */,
+				A734E8042FB81DCD002FEA12 /* WeatherViewModel.swift */,
 				A734E7F82FB6D139002FEA12 /* Assets.xcassets */,
+				A734E8022FB6D298002FEA12 /* Info.plist */,
 				A734E7FA2FB6D139002FEA12 /* Preview Content */,
 			);
 			path = SwiftyWeather;
@@ -137,7 +151,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A734E7F72FB6D136002FEA12 /* ContentView.swift in Sources */,
+				A75362402FBEADCF00D36CE9 /* UnitSystem.swift in Sources */,
+				A734E7F72FB6D136002FEA12 /* WeatherView.swift in Sources */,
+				A75362422FBEAEEF00D36CE9 /* PreferenceView.swift in Sources */,
+				A734E8052FB81DCD002FEA12 /* WeatherViewModel.swift in Sources */,
+				A75362442FC00BED00D36CE9 /* Preference.swift in Sources */,
 				A734E7F52FB6D136002FEA12 /* SwiftyWeatherApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -275,9 +293,9 @@
 				DEVELOPMENT_TEAM = QRX7D8367M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SwiftyWeather/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -304,9 +322,9 @@
 				DEVELOPMENT_TEAM = QRX7D8367M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SwiftyWeather/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
