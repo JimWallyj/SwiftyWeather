@@ -8,7 +8,7 @@
 
 import SwiftUI
 import SwiftData
-// Not sure this is right =
+// Not sure if the following is right =
 @MainActor
 
 struct WeatherView: View {
